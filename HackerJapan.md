@@ -37,3 +37,9 @@ Anti-ROPとしては、
 * [ROP Guard](http://ifsec.blogspot.jp/2012/08/my-bluehat-prize-entry-ropguard-runtime.html)
 * [Submission:/ROP](http://www.vdalabs.com/tools/DeMott_BlueHat_Submission.pdf)
 
+Microsoftのセキュリティツールである[EMET](https://support.microsoft.com/en-us/kb/2458544)は、
+この理論をベースにAnti-ROP機能を搭載しました。
+
+ちなみに日本でもFFRIという会社が、
+特開2010-257275「情報機器、プログラム及び不正なプログラムコードの実行防止方法」として
+2010年に特許を取得しています。The BlueHat Prizeの2年前に、すでに製品化していました。
