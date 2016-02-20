@@ -14,10 +14,7 @@ https://github.com/kenjiaiko/x/tree/master/hj
 主にWindows環境を対象とした前半（6回目まで）に必要なものですが、言及しているだけのものもあります。
 IDA, OllyDbg, Stirling, NASM, ALINKがあれば問題ないと思います。
 
-#### 誤植、その他コメントなど
-3回目の内容はわりと重要です。
-Return-into-libcやROP（Return Oriented Programming）の理解のベースになります。
-
+#### 誤植など
 5-6回目でパスワードを解析しますが、Vista以降ではASLRがきいているため、
 正確なパスワードを入力するとメモリアクセス違反でcrashします。完全に誤植（というかミス）ですね。
 本当は、正確なパスワードを入力すると「正解！」というメッセージボックスが表示されるはずでした。
@@ -26,3 +23,9 @@ Return-into-libcやROP（Return Oriented Programming）の理解のベースに�
 主にセキュリティ機能としてのASLR、Exec-Shield（DEP）、StackGuard、
 そして攻撃手法としてのReturn-into-libc、ROPといったものを学びます。
 環境はUbuntu 10.04.1 LTSでやっていますが、最新版でも問題ないかと思います（未確認ですけれど）。
+また、CTFの問題についても扱っています。
+
+10回目は致命的な誤植があります。修正画像を追加しているのでPDFではなくそっちを見てください。
+またASLRのランダマイズ性能については、2016年現在ではすでに改善されており、問題なかったと記憶しています。
+
+#### コメントなど
