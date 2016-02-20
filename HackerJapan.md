@@ -17,15 +17,23 @@ IDA, OllyDbg, Stirling, NASM, ALINKがあれば問題ないと思います。
 #### 誤植など
 5-6回目でパスワードを解析しますが、Vista以降ではASLRがきいているため、
 正確なパスワードを入力するとメモリアクセス違反でcrashします。完全に誤植（というかミス）ですね。
-本当は、正確なパスワードを入力すると「正解！」というメッセージボックスが表示されるはずでした。
+本当は、正確なパスワードを入力すると、正解を示すメッセージボックスが表示されるはずでした。
 
-7回目以降は、Linuxに環境をうつして、Exploitに関する内容を扱っています。
-主にセキュリティ機能としてのASLR、Exec-Shield（DEP）、StackGuard、
-そして攻撃手法としてのReturn-into-libc、ROPといったものを学びます。
-環境はUbuntu 10.04.1 LTSでやっていますが、最新版でも問題ないかと思います（未確認ですけれど）。
-また、CTFの問題についても扱っています。
+7回目以降は、環境をUbuntu 10.04.1 LTSにしてやっていますが、
+最新版でも問題ないかと思います（ただ未確認ですけれど）。
 
 10回目は致命的な誤植があります。修正画像を追加しているのでPDFではなくそっちを見てください。
 またASLRのランダマイズ性能については、2016年現在ではすでに改善されており、問題なかったと記憶しています。
 
 #### コメントなど
+Windows（32bit）の場合はSEHという例外ハンドラを上書きし、StackGuardを回避する手法がありますが、
+その対策としてSAFESEHオプション、SEHOPなどがあります。この辺りは少しずつですが、まだ進歩しているので
+調べてみてください。
+
+Anti-ROPとしては、
+[The BlueHat Prize](https://www.microsoft.com/security/bluehatprize/)という
+賞金20万ドルの大会で、いくつも対策案が考案されました。
+* [kbouncer](http://www.cs.columbia.edu/~vpappas/papers/kbouncer.pdf)
+* [ROP Guard](http://ifsec.blogspot.jp/2012/08/my-bluehat-prize-entry-ropguard-runtime.html)
+* [Submission:/ROP](http://www.vdalabs.com/tools/DeMott_BlueHat_Submission.pdf)
+
