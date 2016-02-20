@@ -40,6 +40,6 @@ Anti-ROPとしては、
 Microsoftのセキュリティツールである[EMET](https://support.microsoft.com/en-us/kb/2458544)は、
 この理論をベースにAnti-ROP機能を搭載しました。
 
-ちなみに日本でもFFRIという会社が、
+ちなみに日本でも[FFRI](http://www.ffri.jp/)という会社が、
 特開2010-257275「情報機器、プログラム及び不正なプログラムコードの実行防止方法」として
 2010年に特許を取得しています。The BlueHat Prizeの2年前に、すでに製品化されていたのは驚きです。
