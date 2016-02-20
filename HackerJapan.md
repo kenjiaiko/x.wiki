@@ -9,15 +9,4 @@ https://github.com/kenjiaiko/x/tree/master/hj
 を扱っています。
 
 使用しているツール類
-* [IDA 5.0 Freeware](https://www.hex-rays.com/products/ida/support/download.shtml)
-* [OllyDbg](http://www.ollydbg.de/)
-* [Stirling](http://www.vector.co.jp/soft/win95/util/se079072.html)
-
-* [immunity debugger](http://www.immunitysec.com/products/debugger/index.html)
-* [WinDbg](https://msdn.microsoft.com/ja-jp/windows/hardware/gg463016.aspx)
-* [Binary Editor BZ](http://www.forest.impress.co.jp/lib/stdy/program/progeditor/binaryeditbz.html)
-* [Quick Be](https://www.google.co.jp/search?q=QuickBe)
-
-* [NASM](http://www.nasm.us/)
-* [MASM](http://www.masm32.com/)
-* [ALINK](http://alink.sourceforge.net/)
+[IDA 5.0 Freeware](https://www.hex-rays.com/products/ida/support/download.shtml), [OllyDbg](http://www.ollydbg.de/), [Stirling](http://www.vector.co.jp/soft/win95/util/se079072.html), [immunity debugger](http://www.immunitysec.com/products/debugger/index.html), [WinDbg](https://msdn.microsoft.com/ja-jp/windows/hardware/gg463016.aspx), [Binary Editor BZ](http://www.forest.impress.co.jp/lib/stdy/program/progeditor/binaryeditbz.html), [Quick Be](https://www.google.co.jp/search?q=QuickBe), [NASM](http://www.nasm.us/), [MASM](http://www.masm32.com/), [ALINK](http://alink.sourceforge.net/)
