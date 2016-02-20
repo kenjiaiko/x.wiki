@@ -11,8 +11,7 @@ https://github.com/kenjiaiko/x/tree/master/hj
 * [IDA 5.0 Freeware](https://www.hex-rays.com/products/ida/support/download.shtml)
 * [OllyDbg](http://www.ollydbg.de/)
 * [Stirling](http://www.vector.co.jp/soft/win95/util/se079072.html)
-辺りのみです。
 
+興味があれば使ってみてほしいものとして
 * [immunity debugger](http://www.immunitysec.com/products/debugger/index.html)
 * [WinDbg](https://msdn.microsoft.com/ja-jp/windows/hardware/gg463016.aspx)
-辺りも興味があれば使ってみるとよいかもしれません。
