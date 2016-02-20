@@ -5,6 +5,7 @@ https://github.com/kenjiaiko/x/tree/master/hj
 2010 9月号から、2012 7月号まで。
 * 前半はWindows環境におけるReversing（リバースエンジニアリング）
 * 後半はLinux環境におけるExploiting（脆弱性攻撃）
+
 を扱っています。
 
 使用しているツール類（Windows環境において）は、
@@ -15,3 +16,5 @@ https://github.com/kenjiaiko/x/tree/master/hj
 興味があれば使ってみてほしいものとして
 * [immunity debugger](http://www.immunitysec.com/products/debugger/index.html)
 * [WinDbg](https://msdn.microsoft.com/ja-jp/windows/hardware/gg463016.aspx)
+* [Binary Editor BZ](http://www.forest.impress.co.jp/lib/stdy/program/progeditor/binaryeditbz.html)
+* [Quick Be](https://www.google.co.jp/search?q=QuickBe)
