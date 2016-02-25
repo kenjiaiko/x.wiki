@@ -1,1 +1,1 @@
-Welcome to the x wiki!
+Memo Wiki
