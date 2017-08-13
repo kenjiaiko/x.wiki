@@ -25,7 +25,8 @@
  https://1drv.ms/u/s!ApYX-BnkUapSgwCM5cy7TGjgGn4w
 
 ### Exercises: B-4
-(in preparation)
+ Please download from the following game. Please check up what happens if it exceeds 1000 combos. Please also specity/identify Class/Method name and address of the routine.
+ https://1drv.ms/u/s!ApYX-BnkUapSgwHlQUC-7jAiIJc1
 
 ### Exercises: C-1
  The following project(metadata_loader) is only ARM supported. Please rewrite unity_loader_v23.py and also support x86.
