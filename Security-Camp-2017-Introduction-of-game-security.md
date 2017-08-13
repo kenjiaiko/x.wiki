@@ -18,14 +18,14 @@
 
 ### Exercises: B-2
  Please set up "Python" to be able to use in "IDA Demo".
- Reference: How to use this script on "IDA Demo"
- https://github.com/kenjiaiko/unity_metadata_loader
+ Check "How to use this script on IDA Demo" in https://github.com/kenjiaiko/unity_metadata_loader.
 
 ### Exercises: B-3
  A string would be printed in DebugLog after download and execute the apk from the following URL. There two patterns of the string. Please find the address where conditional branch is done. Please also find the name of Class/Method of it.
  https://1drv.ms/u/s!ApYX-BnkUapSgwCM5cy7TGjgGn4w
 
 ### Exercises: B-4
+(in preparation)
 
 ### Exercises: C-1
  The following project(metadata_loader) is only ARM supported. Please rewrite unity_loader_v23.py and also support x86.
