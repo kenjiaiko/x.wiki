@@ -10,7 +10,7 @@
  Find the method to process player's life, damage and death by reversing/analyzing an algorithm of the game downloaded in A-2.
 
 ### Exercises: A-4
- Modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, please check the game file if the modification has been applied by playing it.
+ Modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, check the game file if the modification has been applied by playing it.
 
 ### Exercises: B-1
  Download "IDA Demo" from the following URL.
@@ -33,7 +33,9 @@
  https://github.com/kenjiaiko/unity_metadata_loader
 
 ### Exercises: C-2
-(in preparation)
+ Achieve over 1000 combo in this game.
+ http://www.challenge3.shop/
+ https://1drv.ms/u/s!ApYX-BnkUapSgwbhEQQ0Z0Sq0rzc
 
 ### Exercises: C-3
 (in preparation)
