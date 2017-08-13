@@ -30,3 +30,13 @@
 ### Exercises: C-1
  The following project(metadata_loader) is only ARM supported. Please rewrite unity_loader_v23.py and also support x86.
  https://github.com/kenjiaiko/unity_metadata_loader
+
+### Exercises: C-2
+(in preparation)
+
+### Exercises: C-3
+ This is the DLL of a game built for Windows Store(Universal10). Please check up what happens if it exceeds 1000 combos. Please also specity/identify an address of the routine.
+ https://1drv.ms/u/s!ApYX-BnkUapSgwNnAuzpWvm6-g0M
+
+### Exercises: C-4
+(in preparation)
