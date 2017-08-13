@@ -10,4 +10,4 @@
  Please find the method to process player's life, damage and death by reversing/analyzing an algorithm of the game downloaded in A-2.
 
 ### Exercises: A-4
- Please modify the game file that a player never die against attack of penguin(enemy). After that, please check the game file if the modification has been applied by playing it.
+ Please modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, please check the game file if the modification has been applied by playing it.
