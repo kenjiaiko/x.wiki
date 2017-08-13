@@ -36,8 +36,7 @@
 (in preparation)
 
 ### Exercises: C-3
- This is the DLL of a game built for Windows Store(Universal10). Please check up what happens if it exceeds 1000 combos. Please also specity/identify an address of the routine.
- https://1drv.ms/u/s!ApYX-BnkUapSgwNnAuzpWvm6-g0M
+(in preparation)
 
 ### Exercises: C-4
 (in preparation)
