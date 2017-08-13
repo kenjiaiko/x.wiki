@@ -1,1 +1,0 @@
-# Security Camp 2017 - Introduction of game security -
