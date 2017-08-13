@@ -13,7 +13,7 @@
  Modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, check the game file if the modification has been applied by playing it.
 
 ### Exercises: B-1
- Download this zip file from below URL.
+ Download this zip file from the URL.
  https://1drv.ms/u/s!ApYX-BnkUapSgwK3t_UXCgCwtWf0
 
 ### Exercises: B-2
