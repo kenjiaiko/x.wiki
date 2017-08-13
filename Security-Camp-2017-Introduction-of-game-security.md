@@ -13,10 +13,13 @@
  Modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, check the game file if the modification has been applied by playing it.
 
 ### Exercises: B-1
+ Download this zip file from below URL.
+ https://1drv.ms/u/s!ApYX-BnkUapSgwK3t_UXCgCwtWf0
+
+### Exercises: B-2
  Download "IDA Demo" from the following URL.
  https://www.hex-rays.com/products/ida/support/download_demo.shtml
 
-### Exercises: B-2
  Set up "Python" to be able to use in "IDA Demo". As a reference, 
  check "How to use this script on IDA Demo" in https://github.com/kenjiaiko/unity_metadata_loader.
 
