@@ -45,4 +45,5 @@
  https://1drv.ms/u/s!ApYX-BnkUapSgwNnAuzpWvm6-g0M
 
 ### Exercises: C-4
-(in preparation)
+ This program is built by Unreal Engine. If you'd like to terminate the program, press Esc. Set "Score" to 9 by modifying the game file.
+ https://1drv.ms/u/s!ApYX-BnkUapSgwSxJIJ8ZwutfGAJ
