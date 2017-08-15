@@ -41,7 +41,8 @@
  https://1drv.ms/u/s!ApYX-BnkUapSgwbhEQQ0Z0Sq0rzc
 
 ### Exercises: C-3
-(in preparation)
+ This is the DLL of a game to been built for Windows Store(Universal10). Check up what happens if it exceeds 1000 combos. Also specity/identify address of the routine.
+ https://1drv.ms/u/s!ApYX-BnkUapSgwNnAuzpWvm6-g0M
 
 ### Exercises: C-4
 (in preparation)
