@@ -12,6 +12,8 @@
 ### Exercises: A-4
  Modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, check the game file if the modification has been applied by playing it.
 
+
+
 ### Exercises: B-1
  Download this zip file from the URL.
  https://1drv.ms/u/s!ApYX-BnkUapSgwK3t_UXCgCwtWf0
@@ -30,6 +32,8 @@
 ### Exercises: B-4
  Download from the following game. Check up what happens if it exceeds 1000 combos. Also specity/identify name of Class/Method and address of the routine.
  https://1drv.ms/u/s!ApYX-BnkUapSgwHlQUC-7jAiIJc1
+
+
 
 ### Exercises: C-1
  The following project(metadata_loader) is only ARM supported. Rewrite unity_loader_v23.py and also support x86.
