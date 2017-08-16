@@ -12,8 +12,6 @@
 ### Exercises: A-4
  Modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, check the game file if the modification has been applied by playing it.
 
-
-
 ### Exercises: B-1
  Download this zip file from the URL.
  https://1drv.ms/u/s!ApYX-BnkUapSgwK3t_UXCgCwtWf0
@@ -33,8 +31,6 @@
  Download from the following game. Check up what happens if it exceeds 1000 combos. Also specity/identify name of Class/Method and address of the routine.
  https://1drv.ms/u/s!ApYX-BnkUapSgwHlQUC-7jAiIJc1
 
-
-
 ### Exercises: C-1
  The following project(metadata_loader) is only ARM supported. Rewrite unity_loader_v23.py and also support x86.
  https://github.com/kenjiaiko/unity_metadata_loader
@@ -51,3 +47,19 @@
 ### Exercises: C-4
  This program is built by Unreal Engine. If you'd like to terminate the program, press Esc. Set "Score" to 9 by modifying the game file.
  https://1drv.ms/u/s!ApYX-BnkUapSgwSxJIJ8ZwutfGAJ
+
+### Exercises: D-1
+ These game saves the encoded "score" on memory. How is the score encoded?
+ https://1drv.ms/u/s!ApYX-BnkUapSgwpqjIFLvjgeNmlY
+ https://1drv.ms/u/s!ApYX-BnkUapSgwiYSEyY8cbh9FSf
+
+### Exercises: D-2
+ Decrypt Assembly-CSharp.dll.
+ https://1drv.ms/u/s!ApYX-BnkUapSgwl4Q6DGFMZt_YOH
+
+### Exercises: D-3
+ Decrypt Assembly-CSharp.dll.
+ https://1drv.ms/u/s!ApYX-BnkUapSgwesjc7eZ1jultzU
+
+### Exercises: D-4
+(in preparation)
