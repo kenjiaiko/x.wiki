@@ -21,7 +21,7 @@
  https://www.hex-rays.com/products/ida/support/download_demo.shtml
 
  Set up "Python" to be able to use in "IDA Demo". As a reference, 
- check "How to use this script on IDA Demo" in https://github.com/kenjiaiko/unity_metadata_loader.
+ check "How to use this script on IDA Demo" in https://github.com/kenjiaiko/unity_metadata_loader or https://gist.github.com/jaybosamiya/951193ae774dfc127b513a93795a46c7
 
 ### Exercises: B-3
  A string would be printed in DebugLog after download and execute the apk from the following URL. There two patterns of the string. Find the address where conditional branch is done. Also find the name of Class/Method of it.
