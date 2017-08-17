@@ -9,6 +9,7 @@
 
 ### Exercises: A-3
  Find the method to process player's damage and death by reversing/analyzing an algorithm of the game downloaded in A-2.
+ Hint: Assembly-CSharp.dll/BlueIce/PlayerHealth
 
 ### Exercises: A-4
  Modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, check the game file if the modification has been applied by playing it.
