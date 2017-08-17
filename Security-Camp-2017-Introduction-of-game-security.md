@@ -59,6 +59,9 @@
  This program is built by Unreal Engine. If you'd like to terminate the program, press Esc. Set "Score" to 9 by modifying the game file.
  https://1drv.ms/u/s!ApYX-BnkUapSgwSxJIJ8ZwutfGAJ
 
+
+ Hint: .pak: 00112496
+
 ### Exercises: D-1
  These game saves the encoded "score" on memory. How is the score encoded?
  https://1drv.ms/u/s!ApYX-BnkUapSgwpqjIFLvjgeNmlY
