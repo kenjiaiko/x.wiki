@@ -1,6 +1,7 @@
 ### Exercises: A-1
  Install dnSpy on your computer.
  https://github.com/0xd4d/dnSpy
+ https://ci.appveyor.com/project/0xd4d/dnspy/branch/master/artifacts
 
 ### Exercises: A-2
  Download the game from the following URL.
