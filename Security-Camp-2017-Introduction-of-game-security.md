@@ -9,6 +9,8 @@
 
 ### Exercises: A-3
  Find the method to process player's damage and death by reversing/analyzing an algorithm of the game downloaded in A-2.
+
+
  _Hint: Assembly-CSharp.dll/BlueIce/PlayerHealth_
 
 ### Exercises: A-4
@@ -28,8 +30,10 @@
 ### Exercises: B-3
  A string would be printed in DebugLog after download and execute the apk from the following URL. There two patterns of the string. Find the address where conditional branch is done. Also find the name of Class/Method of it.
  https://1drv.ms/u/s!ApYX-BnkUapSgwCM5cy7TGjgGn4w
- Hint1: lib\armeabi-v7a\libil2cpp.so
- Hint2: 00401344
+
+
+ _Hint1: lib\armeabi-v7a\libil2cpp.so_
+ _Hint2: 00401344_
 
 ### Exercises: B-4
  Download from the following game. Check up what happens if it exceeds 1000 combos. Also specity/identify name of Class/Method and address of the routine.
