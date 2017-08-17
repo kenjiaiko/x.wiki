@@ -62,4 +62,4 @@
  https://1drv.ms/u/s!ApYX-BnkUapSgwesjc7eZ1jultzU
 
 ### Exercises: D-4
-(in preparation)
+ Think about a way to make the program downloaded in A-2 more secure. ex: encrypt *.dll.
