@@ -19,7 +19,7 @@
 
 ### Exercises: B-2
  Download "IDA Demo" from the following URL.
- https://www.hex-rays.com/products/ida/support/download_demo.shtml
+ https://1drv.ms/u/s!ApYX-BnkUapSgwtHUaBY_wXQIa8w
 
  Set up "Python" to be able to use in "IDA Demo". As a reference, 
  check "How to use this script on IDA Demo" in https://github.com/kenjiaiko/unity_metadata_loader or https://gist.github.com/jaybosamiya/951193ae774dfc127b513a93795a46c7
