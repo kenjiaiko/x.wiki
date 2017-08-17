@@ -47,6 +47,7 @@
 
 ### Exercises: C-2
  Achieve over 1000 combo in this game.
+ http://cedec.seccon.jp/camp2017/
  http://www.challenge3.shop/
  https://1drv.ms/u/s!ApYX-BnkUapSgwbhEQQ0Z0Sq0rzc
 
