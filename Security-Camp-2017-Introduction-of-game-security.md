@@ -17,7 +17,7 @@
  Modify the game file(downloaded in A-2) that a player never die against attack of penguin(enemy). After that, check the game file if the modification has been applied by playing it.
 
 ### Exercises: B-1
- Download "IDA Demo" from the following URL.
+ Download/Install "IDA Demo" from the following URL.
  https://1drv.ms/u/s!ApYX-BnkUapSgwtHUaBY_wXQIa8w
 
 ### Exercises: B-2
