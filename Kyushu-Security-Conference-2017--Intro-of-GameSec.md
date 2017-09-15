@@ -17,9 +17,17 @@
 ### A-3
  Modify the game file(downloaded in A-1) that a player never die against attack of penguin(enemy). After that, check the game file if the modification has been applied by playing it.
 
-### Exercises: B-1 (Mac)
-### Exercises: B-2 (Mac)
+### A-4
+ Find other cheat.
+
+## Exercises: B (Mac)
+ Exercises: A is a practice for Mac.
+
+### B-1
+
+### B-2
  Please count up to 200000000.
-### Exercises: B-3 (Mac)
+
+### B-3
 
 
