@@ -21,7 +21,7 @@
 ### A-4
  Find other cheat.
 
-### A-5
+### A-5 (extra)
  Decrypt this game's DLL.
  https://1drv.ms/u/s!ApYX-BnkUapSgwysIzWYT-5FTvm-
 
@@ -43,7 +43,7 @@
 ### B-4 
  What is the maximum score that can be registered?
 
-### B-5
+### B-5 (extra)
  Achieve over 1000 combo in this game.
  http://cedec.seccon.jp/camp2017/
  http://www.challenge3.shop/
