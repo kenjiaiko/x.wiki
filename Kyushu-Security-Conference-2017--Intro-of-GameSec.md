@@ -32,7 +32,7 @@
  Count up to 200,000,000 on the app(downloaded in B-1).
 
 ### B-3
- Hack the score of this app.
+ Hack the score of this app on Web Site.
  You can check your score from the following URL, if it is in top10.
 
 ### B-4 
