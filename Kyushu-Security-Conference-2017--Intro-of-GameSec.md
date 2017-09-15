@@ -12,3 +12,11 @@
 
 
  _Hint: Assembly-CSharp.dll/BlueIce/PlayerHealth_
+
+
+### Exercises: B-1 (Mac)
+### Exercises: B-2 (Mac)
+ Please count up to 200000000.
+### Exercises: B-3 (Mac)
+
+
