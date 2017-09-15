@@ -21,6 +21,11 @@
 ### A-4
  Find other cheat.
 
+### A-5
+ Decrypt this game's DLL.
+ https://1drv.ms/u/s!ApYX-BnkUapSgwysIzWYT-5FTvm-
+
+
 ## Exercises: B (Mac)
  Exercises: B is a practice for Mac.
 
@@ -37,3 +42,9 @@
 
 ### B-4 
  What is the maximum score that can be registered?
+
+### B-5
+ Achieve over 1000 combo in this game.
+ http://cedec.seccon.jp/camp2017/
+ http://www.challenge3.shop/
+ https://1drv.ms/u/s!ApYX-BnkUapSgwbhEQQ0Z0Sq0rzc
