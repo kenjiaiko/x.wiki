@@ -25,14 +25,15 @@
  Exercises: B is a practice for Mac.
 
 ### B-1
- Download the app from the following URL.
+ Download the app from the following URL. 
  http://
 
 ### B-2
  Count up to 200000000 on the app(downloaded in B-1).
 
 ### B-3
- Hack the score of this app. You can check your score from the following URL, if it is in top10.
+ Hack the score of this app.
+ You can check your score from the following URL, if it is in top10.
 
 ### B-4 
  What is the maximum score that can be registered?
