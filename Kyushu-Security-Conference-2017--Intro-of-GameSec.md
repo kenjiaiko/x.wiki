@@ -29,7 +29,7 @@
  http://
 
 ### B-2
- Count up to 200000000 on the app(downloaded in B-1).
+ Count up to 200,000,000 on the app(downloaded in B-1).
 
 ### B-3
  Hack the score of this app.
