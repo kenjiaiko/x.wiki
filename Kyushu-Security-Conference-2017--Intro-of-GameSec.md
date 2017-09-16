@@ -31,7 +31,7 @@
 
 ### B-1
  Download the app from the following URL. 
- http://
+ https://1drv.ms/u/s!ApYX-BnkUapSgw3q5Whm9hkAglv1
 
 ### B-2
  Count up to 200,000,000 on the app(downloaded in B-1).
