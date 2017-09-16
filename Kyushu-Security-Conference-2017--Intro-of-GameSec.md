@@ -1,3 +1,6 @@
+## Intro
+ https://www.slideshare.net/linecorp/cedec2017-line
+
 ## Exercises: A (Windows)
  Exercises: A is a practice for Windows.
 
