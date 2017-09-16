@@ -39,9 +39,10 @@
 ### B-3
  Hack the score of this app on Web Site.
  You can check your score from the following URL, if it is in top10.
+ https://cedec.seccon.jp/cedec2017/
 
 ### B-4 
- What is the maximum score that can be registered?
+ What is the maximum score that can be registered on this site(URL of B-3)?
 
 ### B-5 (extra)
  Achieve over 1000 combo in this game.
