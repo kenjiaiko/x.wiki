@@ -36,6 +36,8 @@
 ### B-2
  Count up to 200,000,000 on the app(downloaded in B-1).
 
+ _Hint: __ZN10HelloWorld12onTouchBeganEPN7cocos2d5TouchEPNS0_5EventE:_
+
 ### B-3
  Hack the score of this app on Web Site.
  You can check your score from the following URL, if it is in top10.
