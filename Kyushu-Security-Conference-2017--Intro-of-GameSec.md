@@ -58,3 +58,8 @@
  http://cedec.seccon.jp/camp2017/
  http://www.challenge3.shop/
  https://1drv.ms/u/s!ApYX-BnkUapSgwbhEQQ0Z0Sq0rzc
+
+## for Next Stage
+2016: http://1drv.ms/u/s!AtaQw-wbmFVpey-cWSc8e4RQJlQ
+
+2017: http://cedec.seccon.jp/Two0lnaNa/
