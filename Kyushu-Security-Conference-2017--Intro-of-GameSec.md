@@ -33,6 +33,8 @@
  Download the app from the following URL. 
  https://1drv.ms/u/s!ApYX-BnkUapSgw3q5Whm9hkAglv1
 
+ Install Hopper on your computer: https://www.hopperapp.com/
+
 ### B-2
  Count up to 200,000,000 on the app(downloaded in B-1).
 
